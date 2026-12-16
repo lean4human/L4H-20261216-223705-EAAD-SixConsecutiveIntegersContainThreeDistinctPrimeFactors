@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-223705-EAAD-SixConsecutiveIntegersContainThreeDistinctPrimeFactors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a2bb93c004deba074cbb12d394b094a665c1771a27b1dbab2f740db195db364c",
+      "source": {
+        "revision": "f3e0c3b1d3d14554491adb44e860bceaca975c68",
+        "path": "README.md",
+        "sha256": "c9847751907b4cf6860bcd5f829bc73b53b8c00919892af57435c6b303650eb1",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Problem 891, second paragraph of the additional text, beginning “This is unknown even for”, six-consecutive-integer question. Historical antecedent in ErSe67, printed p. 430 (PDF p. 3), last sentence before REFERENCE.",
+        "prior_credit": "Erdős and Selfridge remark that they cannot improve Schinzel’s bound even in the two-prime case. Thomas F. Bloom’s Erdős Problems 891 states the six-integer question explicitly. Schinzel’s bound in this case is ten consecutive integers for all sufficiently large starting points. Desmond Weisenberg’s conditional observation gives arbitrarily late five-integer blocks whose terms each have at most two distinct prime factors, assuming Dickson’s conjecture.\n\n埃尔德什与塞尔弗里奇指出，即使在两个素数的情形，他们也无法改进 Schinzel 的界。Thomas F. Bloom 的 Erdős Problems 第 891 题明确提出了六个连续整数的问句。这个情形的 Schinzel 上界为十个连续整数，适用于所有充分大的起点。在 Dickson 猜想成立的条件下，Desmond Weisenberg 的观察给出起点任意大的五项连续整数段，其中各项至多有两个不同的素因子。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a threshold $N$ such that for every integer $n\\ge N$, one of $n,n+1,\\ldots,n+5$ has at least three distinct prime factors? In other words, must some $m\\in[n,n+6)$ satisfy $\\omega(m)\\ge 3$?",
+          "title": "At least three distinct prime factors in one of six consecutive integers (Erdős Problem 891)",
+          "value": "The answer determines whether length six alone forces a term with at least three distinct prime factors in every sufficiently late block, already the first case of the general question."
+        },
+        "zh": {
+          "statement": "是否存在阈值 $N$，使得对每个整数 $n\\ge N$，连续六项 $n,n+1,\\ldots,n+5$ 中至少有一项含三个或更多不同的素因子？等价地，是否必有 $m\\in[n,n+6)$ 满足 $\\omega(m)\\ge 3$？",
+          "title": "六个连续整数中是否有一项至少含三个不同素因子（埃尔德什第 891 题）",
+          "value": "判定一般问题的首个情形，即充分靠后的任意六项连续整数段是否必有一项至少含三个不同的素因子。"
+        }
+      }
+    }
+  }
 }
